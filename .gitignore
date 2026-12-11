@@ -1,0 +1,10 @@
+# このMacで使う仮想環境
+.venv/
+
+# PythonとmacOSが自動生成するファイル
+__pycache__/
+*.pyc
+.DS_Store
+
+# 学習で生成するチェックポイントと画像
+runs/
